@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the single-page case study in the TanStack home route, editable evidence/content in `src/content/study.ts`, and coordinated original vector scenery in `src/components/StoryScene.tsx`; this separates research editing from presentation.
+- Conceptual prototypes are disconnected, session-only demonstrations; never silently connect them to SyntrofAI or persist participant feedback.
+- Reference the exact original landscape through its CDN asset pointer; keep binary assets out of the repository.
