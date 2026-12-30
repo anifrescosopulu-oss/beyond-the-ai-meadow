@@ -3,6 +3,7 @@
 export const resources = {
   home: 'https://syntrofai.com/', platform: 'https://platform.syntrofai.com/',
   docs: 'https://docs.syntrofai.com/docs/introduction/',
+  zendeskCx: 'https://www.zendesk.com/blog/customer-experience/relationships/why-companies-should-invest-in-the-customer-experience/',
   agents: 'https://docs.syntrofai.com/docs/agents/', teams: 'https://docs.syntrofai.com/docs/teams/',
 };
 export const chapters = [
@@ -23,8 +24,8 @@ export const industries = [
   { name: 'Healthcare Operations', slug: 'healthcare-ops', object: 'The care satchel', motif: 'healthcare', description: 'Benefits verification and delayed payer claims.', process: ['Check benefits information in the appropriate sources.', 'Identify delayed claims and their available records.', 'Prepare administrative follow-up for authorised review.'] },
 ] as const;
 export const findings = [
-  { kind: 'Personal observation', title: 'A registration that did not become access', text: 'The author submitted an individual Starter request. The account remained pending and was later removed after SyntrofAI clarified its current eligibility policy. This describes one application, not every applicant’s experience.', evidence: 'Author account + SyntrofAI email received 30 December 2026 · originals not attached' },
-  { kind: 'Reported email evidence', title: 'The B2B eligibility requirement', text: 'SyntrofAI stated that workspace access is currently open only to established B2B companies and operating teams, and that personal or individual accounts are not being opened. Applicants representing a B2B company may submit a new request with company details.', evidence: 'SyntrofAI email received 30 December 2026 · original not attached' },
+  { kind: 'Reported email evidence', title: 'A manual review stage was communicated', text: 'On 27 December 2026, SyntrofAI confirmed that the author’s Starter registration was in its review queue. The email said each workspace was reviewed personally before access was opened and that a direct link would be emailed after approval. This communicated a review process, not a guarantee of approval.', evidence: 'SyntrofAI email dated 27 December 2026 · reviewed in author’s Gmail · redacted copy not attached' },
+  { kind: 'Reported email evidence', title: 'The later eligibility decision', text: 'On 30 December 2026, SyntrofAI said the pending individual account had been removed because workspace access was currently open only to established B2B companies and operating teams. It said personal or individual accounts were not being opened and invited applicants representing a B2B company to submit a new request with company details.', evidence: 'SyntrofAI email dated 30 December 2026 · reviewed in author’s Gmail · redacted copy not attached' },
   { kind: 'Open question', title: 'What does an invitation unlock?', text: 'The invitation-code purpose and the three-company limit needed clarification. Their actual rules are not established by this case study.', evidence: 'Author’s onboarding questions · invitation model unconfirmed' },
   { kind: 'Personal observation', title: 'Documentation as a guide', text: 'Official Agents and Teams documentation helped the author understand how to begin setting up specialists and groups.', evidence: 'Official Agents / Teams documentation + author reflection' },
   { kind: 'Company-published description', title: 'Evidence before action', text: 'Public finance materials describe source-linked evidence and human approval. This is a published product description, not a workflow independently tested here.', evidence: 'Official Finance & Accounting industry page' },
