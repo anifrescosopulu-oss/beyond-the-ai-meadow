@@ -29,7 +29,7 @@ But building an AI workforce involves more than making agents capable of perform
 That is where this investigation begins.
 
 ## 01. Things I learned: Understanding the customer experience behind a product
-While exploring SyntrofAI, I also spent time learning about customer experience through Zendesk's customer experience resources.
+While exploring SyntrofAI, I also studied customer experience through Zendesk's guide, [What is customer experience? A comprehensive guide](https://www.zendesk.com/blog/customer-experience/relationships/why-companies-should-invest-in-the-customer-experience/), last updated 14 June 2026. This was a learning resource for the author, not an independent research study.
 
 One distinction stood out to me:
 **Customer experience (CX) is broader than customer support.**
@@ -60,8 +60,9 @@ The difference is not simply whether a problem occurred. It is also how the busi
 
 Zendesk's Customer Experience Trends Report 2026 highlights some important consumer expectations:
 - **70%** of consumers believe there is a clear gap between companies that leverage AI effectively in customer service and those that do not.
-- **73%** of consumers will switch to a competitor after multiple bad experiences with a brand.
 - **60%** of consumers have purchased from one brand over another based on the service they expect to receive.
+
+The 70% figure is attributed in the guide to Zendesk's Customer Experience Trends Report 2026; the 60% figure is attributed to Zendesk Benchmark data. The linked guide does not substantiate the previously listed 73% switching figure, so that statistic has been omitted until a separate source is available.
 
 These findings reinforce an important business lesson: customer experience can influence brand loyalty, retention, purchasing decisions and revenue.
 
@@ -232,8 +233,8 @@ After exploring SyntrofAI's public materials, documentation and my own registrat
 These are observations and improvement opportunities from my investigation, not claims that every customer experiences the same problems.
 
 ### Problem 1 — Eligibility was clarified only after registration
-I submitted a Starter registration as an individual. My account remained pending, and the dashboard displayed a member status, an invitation code and a three-company restriction. On 30 December 2026, SyntrofAI emailed to say that my pending account had been removed because workspace access is currently open only to established B2B companies and operating teams. The email explicitly stated that personal and individual accounts are not being opened at this time. It invited applicants representing a B2B company to submit a new request with company details.
-This message clarifies the eligibility decision for my application. It also changes the interpretation of the earlier pending stage: the issue was not simply a delayed individual account review. The eligibility requirement was not clear to me before I submitted the request.
+I submitted a Starter registration as an individual. On 27 December 2026, SyntrofAI emailed to confirm that my registration was in its review queue. The message said each workspace was reviewed personally before access was opened and that a direct link would be emailed after approval. My dashboard also displayed a member status, an invitation code and a three-company restriction. On 30 December 2026, SyntrofAI sent a separate email saying that my pending account had been removed because workspace access was currently open only to established B2B companies and operating teams. The email explicitly stated that personal and individual accounts are not being opened at this time. It invited applicants representing a B2B company to submit a new request with company details.
+The two messages establish a sequence: my application first entered a stated manual review process, then I received an eligibility decision explaining that individual accounts were not being opened. The review email did not guarantee approval; the later message clarified that my individual application was outside the current access criteria. The eligibility requirement was not clear to me before I submitted the request.
 **The underlying improvement opportunity:** Make eligibility criteria and the distinction between individual and company applications prominent before registration, then explain the decision and next steps clearly.
 
 ### Problem 2 — The distance between product discovery and first-task completion
@@ -420,5 +421,5 @@ That is the approach behind this issue of Beyond AI.
 *Beyond AI — Exploring products, identifying business problems and turning observations into practical solutions.*
 
 ### Research and evidence notes
-This investigation draws on SyntrofAI's publicly available website and documentation, personal observations from the Starter registration journey, and an email from SyntrofAI received on 30 December 2026 confirming that the pending individual account had been removed because access is currently limited to established B2B companies and operating teams.
+This investigation draws on SyntrofAI's publicly available website and documentation; the author's personal Starter registration observations; two SyntrofAI emails dated 27 December 2026 (registration placed in manual review) and 30 December 2026 (individual account removed under the stated B2B eligibility policy); and Zendesk's customer experience guide linked in Section 01. The emails were reviewed in the author's Gmail; redacted copies are not embedded in this publication.
 The finance workflow and industry examples are illustrative scenarios. The proposed improvements are independent recommendations. The author did not receive workspace access and therefore did not test the SyntrofAI workspace. No unverified product behaviour is presented as an established fact.
