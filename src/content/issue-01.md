@@ -231,11 +231,10 @@ After exploring SyntrofAI's public materials, documentation and my own registrat
 
 These are observations and improvement opportunities from my investigation, not claims that every customer experiences the same problems.
 
-### Problem 1 — Uncertainty during registration and access
-During my Starter registration, I encountered a pending-access/review stage. The communication I received did not provide an estimated review timeframe.
-The dashboard also displayed a member status, an invitation code and a three-company restriction. I needed more clarity about how these elements related to obtaining access.
-The public Starter pricing information described instant access, which made the distinction between registration and workspace availability worth clarifying.
-**The underlying problem:** Customers need to understand their current status and what they should expect next.
+### Problem 1 — Eligibility was clarified only after registration
+I submitted a Starter registration as an individual. My account remained pending, and the dashboard displayed a member status, an invitation code and a three-company restriction. On 30 December 2026, SyntrofAI emailed to say that my pending account had been removed because workspace access is currently open only to established B2B companies and operating teams. The email explicitly stated that personal and individual accounts are not being opened at this time. It invited applicants representing a B2B company to submit a new request with company details.
+This message clarifies the eligibility decision for my application. It also changes the interpretation of the earlier pending stage: the issue was not simply a delayed individual account review. The eligibility requirement was not clear to me before I submitted the request.
+**The underlying improvement opportunity:** Make eligibility criteria and the distinction between individual and company applications prominent before registration, then explain the decision and next steps clearly.
 
 ### Problem 2 — The distance between product discovery and first-task completion
 The documentation introduces several product components, including Nova, agents, teams and workflows.
@@ -421,5 +420,5 @@ That is the approach behind this issue of Beyond AI.
 *Beyond AI — Exploring products, identifying business problems and turning observations into practical solutions.*
 
 ### Research and evidence notes
-This investigation draws on SyntrofAI's publicly available website and documentation, personal observations from the Starter registration journey, and Zendesk's customer experience research.
-The finance workflow and industry examples are illustrative scenarios. The proposed improvements are independent recommendations. The actual SyntrofAI workspace has not yet been tested, so no unverified product behaviour is presented as an established fact.
+This investigation draws on SyntrofAI's publicly available website and documentation, personal observations from the Starter registration journey, and an email from SyntrofAI received on 30 December 2026 confirming that the pending individual account had been removed because access is currently limited to established B2B companies and operating teams.
+The finance workflow and industry examples are illustrative scenarios. The proposed improvements are independent recommendations. The author did not receive workspace access and therefore did not test the SyntrofAI workspace. No unverified product behaviour is presented as an established fact.
