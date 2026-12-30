@@ -81,10 +81,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Beyond the AI" },
+      { title: "Beyond AI — Issue 01" },
       { name: "description", content: "An independent countryside case study of the SyntrofAI customer experience." },
       
-      { property: "og:title", content: "Beyond the AI" },
+      { property: "og:title", content: "Beyond AI — Issue 01" },
       { property: "og:description", content: "An independent countryside case study of the SyntrofAI customer experience." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -6,9 +6,11 @@ export const resources = {
   agents: 'https://docs.syntrofai.com/docs/agents/', teams: 'https://docs.syntrofai.com/docs/teams/',
 };
 export const chapters = [
-  ['welcome', 'Welcome'], ['meet', 'Meet SyntrofAI'], ['industries', 'Eight little worlds'],
-  ['journey', 'Customer journey'], ['journal', 'Field journal'], ['garden', 'Idea garden'],
-  ['prototypes', 'Try an idea'], ['guestbook', 'Guestbook & testing'], ['conclusion', 'Until next time'],
+  ['welcome', 'Welcome · Issue 01'], ['meet', 'Introduction · SyntrofAI'], ['cx', '01 · Customer experience'],
+  ['industries', '02 · Eight little worlds'], ['finance', '03 · Finance scenario'], ['journey', 'Registration journey'],
+  ['journal', '04 · Field journal'], ['garden', '05 · Proposed solutions'], ['prototypes', 'Try an idea'],
+  ['implementation', '06 · Implementation'], ['measures', '07 · Success measures'],
+  ['guestbook', 'Guestbook & testing'], ['conclusion', '08 · Conclusion & evidence'],
 ] as const;
 export const industries = [
   { name: 'Agencies & Recruiting', slug: 'agencies-recruiting', object: 'The hiring notice', motif: 'agency', description: 'Company and candidate profiles, hiring signals, and research.', process: ['Gather company and candidate context.', 'Review hiring signals and research sources.', 'Check the prepared information before acting.'] },
